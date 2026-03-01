@@ -8,7 +8,7 @@ Probably not. December is busy and I have 4 kids now (as of last month)
 
 ### What language am I using?
 
-Mostly Typescript. I might do some of them in Go if I feel like it
+Mostly Typescript. I might do some of them in Go if I feel like it. (edit: i didn't)
 
 ### How to run the code?
 
